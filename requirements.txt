@@ -1,0 +1,4 @@
+flask
+pytz
+python-docx
+python-pptx
