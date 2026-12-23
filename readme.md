@@ -11,7 +11,7 @@ For teams building Windows applications or data pipelines, this means:
 - Safe, offline development on standard laptops.
 - Automated CI/CD integration using standard Python venv.
 
-Check out the repository, run the PowerShell installer and start building locally in seconds! 
+Check out the repository, run the PowerShell or Bash installer and start building locally in seconds! 
 
 And do you have any suggestion/request? Leave a comment.
 
